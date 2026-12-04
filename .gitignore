@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Django secrets and local settings
+.env
+.env.*
+!.env.example
+settings_local.py
+
+# AWS credentials and keys
+*.pem
+.aws/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Local development
+db.sqlite3
